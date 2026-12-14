@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN">
-<head>
+<head><meta name="mr-edition" content="24fb5521957c25c6">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="神的世界 · 深夜乐团。选择你的旅人，和朋友在六个世界里找回一首歌。免费试玩，无需登录。">
@@ -61,7 +61,7 @@ function request(name,priority='auto'){
 // A single network failure must not trap a player behind the loading screen.
 const actors=['nova','echo','velvet','ember','pulse','lune']
 let style
-try{style=JSON.parse(localStorage.getItem('divine.1')||'{}')?.style}catch{}
+try{style=JSON.parse(localStorage.getItem('divine.1'+(localStorage.getItem('divine.pass.1.active')?'.'+localStorage.getItem('divine.pass.1.active'):''))||'{}')?.style}catch{}
 const hero=actors[style?.body]||'lune'
 let release
 const first=new Promise(resolve=>{release=resolve})
@@ -78,7 +78,7 @@ addEventListener('DOMContentLoaded',()=>{
 <meta name="theme-color" content="#071014">
 <title>神的世界 · 深夜乐团</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e1617'/%3E%3Cpath d='M32 6Q33 30 56 32Q33 34 32 58Q31 34 8 32Q31 30 32 6' fill='%23ffdf94'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="scene-7ac3de8b96.css">
+<link rel="stylesheet" href="scene-4cf2a84f96.css">
 </head>
 <body>
 <div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
@@ -95,7 +95,7 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
   const skies=['lotus','dao','tarot','choir','greek','egypt']
   let at=2
   try{
-    const saved=JSON.parse(localStorage.getItem('divine.1')||'{}')?.at
+    const saved=JSON.parse(localStorage.getItem('divine.1'+(localStorage.getItem('divine.pass.1.active')?'.'+localStorage.getItem('divine.pass.1.active'):''))||'{}')?.at
     if(Number.isInteger(saved)&&skies[saved])at=saved
   }catch{}
   const land=document.getElementById('land')
@@ -186,5 +186,5 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
 <output id="toast" role="status"></output>
 <script defer src="vendor/three.min.js"></script>
 <script defer src="relay-75edc7f9be.js"></script>
-<script defer src="travel-15b5ae765e.js"></script>
+<script defer src="travel-f028b007bd.js"></script>
 </body></html>
