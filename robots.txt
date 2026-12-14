@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Allow: /midnight-realms/
+Sitemap: https://welay21312312321.github.io/midnight-realms/sitemap.xml

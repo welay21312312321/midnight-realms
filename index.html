@@ -1,11 +1,43 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta name="mr-edition" content="257fe5e67897068b">
-<meta name="robots" content="noindex,nofollow">
+<head><meta name="mr-edition" content="576c347cee5852e3">
+<meta charset="utf-8"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="神的世界 · 深夜乐团。选择你的旅人，和朋友在六个世界里找回一首歌。免费试玩，无需登录。">
+<link rel="canonical" href="https://welay21312312321.github.io/midnight-realms/">
+<meta name="description" content="下班了，脑子还在开会？敲几下木鱼、抽一张今日签，或约朋友去星庭找回六境的旋律。手机和电脑都能免费玩，免注册，可单机也可联机。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="神的世界 · 深夜乐团 | 今晚，你会遇见哪位旅人？">
+<meta property="og:description" content="敲木鱼、抽今日签、和朋友一起探索六境。3D 网页游戏，免注册，点开就玩。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://welay21312312321.github.io/midnight-realms/">
+<meta property="og:image" content="https://welay21312312321.github.io/midnight-realms/midnight.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="神的世界 · 深夜乐团六位旅人同台">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"神的世界 · 深夜乐团","alternateName":"Midnight Realms · Midnight Band","url":"https://welay21312312321.github.io/midnight-realms/","image":"https://welay21312312321.github.io/midnight-realms/midnight.jpg","isAccessibleForFree":true,"inLanguage":["zh-Hans","zh-Hant","en","ko"],"gamePlatform":"Web browser","playMode":["https://schema.org/SinglePlayer","https://schema.org/MultiPlayer"],"description":"六位旅人邀你走进六个 3D 世界。独自听雨、抽签，或与朋友同游，完成每日任务解锁新场景。"}
+</script>
 
-<meta charset="utf-8"><script>// Inline only in the hosted build. The portable build embeds the original library.
+<script id="arrival" data-trial>
+// One draw per new guest, shared by the splash, mesh preload and save.
+// An empty account on this device is a cloud restore, never a new guest.
+;(()=>{
+ const portraits=['look-female','look-male','look-lumi','look-pip','look-alien','look-momo']
+ let key='divine.1',style,fresh=false
+ try{
+  const id=document.currentScript.hasAttribute('data-trial')&&localStorage.getItem('divine.pass.1.active')
+  if(/^[a-f0-9]{32}$/.test(id))key+='.'+id
+  const raw=localStorage.getItem(key)
+  fresh=raw===null&&key==='divine.1'&&!window.HOSTED
+  style=JSON.parse(raw||'{}')?.style
+ }catch{}
+ const pick=n=>Math.floor(Math.random()*n)
+ const starter=fresh?{body:pick(portraits.length),coat:pick(5),hat:pick(3)}:null
+ const saved=style?(Number.isInteger(style.body)&&portraits[style.body]?style.body:0):5
+ window.DR_ARRIVAL={key,portraits,starter,body:starter?.body??saved,toy:style?.toy}
+})()
+</script><script>// Inline only in the hosted build. The portable build embeds the original library.
 ;(()=>{
 'use strict'
 const materials=[["Nova skin",[0.92158,0.57112,0.42327],0.47,0.0],["Nova hair · slate",[0.21953,0.25818,0.38133],0.35,0.0],["Nova rouge",[0.71569,0.24228,0.21223],0.5,0.0],["Nova eyeliner",[0.00972,0.00478,0.01161],0.48,0.0],["Nova vermouth",[0.31399,0.02624,0.05781],0.38,0.0],["Nova pout",[0.67244,0.13014,0.13563],0.39,0.0],["Nova hair · satin",[0.4452,0.46208,0.62396],0.38,0.0],["Nova hair · frost",[0.8388,0.83077,0.89627],0.34,0.0],["NOIR · titanium",[0.15293,0.17144,0.25016],0.29,0.46],["NOIR · vinyl",[0.00857,0.00802,0.01764],0.29,0.0],["NOIR · nickel",[0.47932,0.52712,0.67244],0.23,0.62],["NOIR · soft",[0.00518,0.00478,0.00913],0.55,0.0],["NOIR · ballistic twill",[0.02217,0.02122,0.04092],0.49,0.0],["Tint · Nova garnet",[0.30947,0.00335,0.02519],0.38,0.0],["Tint · Nova lacquer",[0.86316,0.00518,0.02122],0.25,0.0],["NOIR · graphite",[0.06125,0.05613,0.08438],0.35,0.0],["NOIR · platinum",[0.87962,0.87962,1.0],0.19,0.51],["Glow · recording light",[1.0,0.00402,0.01764],0.26,0.0],["NOIR · china",[1.0,0.95597,0.89627],0.34,0.0],["Nova copper",[0.41789,0.05448,0.02122],0.29,0.0],["Nova gaze",[0.13843,0.01444,0.02519],0.32,0.0],["Echo skin",[0.82279,0.47353,0.30054],0.51,0.0],["Echo hair · abyss",[0.00857,0.01161,0.05951],0.31,0.0],["Echo · patch",[0.81485,0.60383,0.43966],0.48,0.0],["Echo rouge",[0.49693,0.14126,0.11444],0.48,0.0],["Echo smirk",[0.18782,0.03689,0.0382],0.51,0.0],["Echo hair · midnight",[0.01444,0.0319,0.13563],0.32,0.0],["Echo hair · blue satin",[0.0319,0.09759,0.30054],0.32,0.0],["Echo · onyx",[0.00518,0.00518,0.01033],0.31,0.0],["Echo · storm",[0.01521,0.01444,0.03071],0.48,0.0],["Tint · Echo sulphur",[0.55201,0.92158,0.00972],0.4,0.0],["Echo kohl",[0.01033,0.00605,0.016],0.42,0.0],["Echo amber",[0.73791,0.36625,0.0356],0.29,0.0],["Echo gaze",[0.36131,0.10462,0.02217],0.32,0.0],["Tint · Echo acid",[0.29177,0.49102,0.00478],0.43,0.0],["Glow · Echo live",[0.71569,1.0,0.09759],0.24,0.0],["Echo · workwear",[0.02956,0.0356,0.06848],0.43,0.0],["Alabaster",[0.964,0.842,0.711],0.49,0.0],["DustyRose",[0.663,0.309,0.316],0.54,0.0],["TintMist",[0.764,0.583,0.813],0.42,0.0],["Kohl",[0.027,0.009,0.031],0.52,0.0],["Mulberry",[0.204,0.069,0.113],0.53,0.0],["Ivory",[0.997,0.924,0.849],0.41,0.0],["HoneyBrass",[0.954,0.562,0.219],0.34,0.59],["Opal",[0.365,0.68,0.83],0.21,0.24],["GlowOpal",[0.917,0.946,1.0],0.23,0.15],["TintSmokyViolet",[0.223,0.13,0.291],0.37,0.0],["TintVesper",[0.481,0.309,0.548],0.39,0.0],["TintAubergine",[0.113,0.047,0.128],0.39,0.0],["Linen",[1.0,0.872,0.687],0.59,0.0],["Saffron",[0.981,0.211,0.017],0.52,0.0],["Coffee",[0.084,0.024,0.017],0.58,0.0],["Guava",[0.875,0.25,0.175],0.57,0.0],["Rust",[0.664,0.067,0.011],0.56,0.0],["Ink",[0.008,0.004,0.009],0.41,0.0],["Chalk",[1.0,0.966,0.848],0.47,0.0],["Amber",[1.0,0.454,0.036],0.31,0.0],["Butter",[1.0,0.764,0.235],0.35,0.0],["Cedar",[0.338,0.078,0.026],0.54,0.0],["TintTape",[0.133,0.125,0.132],0.46,0.0],["Ginger",[1.0,0.39,0.041],0.51,0.0],["TintWaxedLeather",[0.016,0.019,0.034],0.32,0.0],["OldGold",[0.912,0.435,0.114],0.31,0.52],["SmokedGlass",[0.016,0.138,0.181],0.25,0.3],["Aqua",[0.073,0.342,0.384],0.23,0.4],["Silver",[0.746,0.709,0.696],0.31,0.39],["TintCarbon",[0.052,0.055,0.082],0.35,0.0],["Shearling",[0.947,0.726,0.464],0.76,0.0],["Chino",[0.309,0.18,0.105],0.63,0.0],["Soot",[0.01096,0.00802,0.02624],0.63,0.0],["Freehand",[0.02029,0.00802,0.05286],0.64,0.0],["Bit",[0.16513,0.06301,0.28744],0.26,0.22],["Stud",[0.53328,0.521,0.73046],0.18,0.64],["Radio",[0.67954,0.97345,0.00802],0.28,0.19],["Mouth",[0.00274,0.00246,0.00972],0.34,0.0],["Snow",[1.0,0.90466,0.84687],0.36,0.0],["Tongue",[0.98225,0.04817,0.13014],0.29,0.0],["TintBerry",[0.2705,0.00605,0.05951],0.4,0.14],["GlowRich",[0.70838,0.97345,0.0648],0.25,0.0],["TintCandy",[0.73791,0.00913,0.18782],0.32,0.16],["Felt",[1.0,0.80695,0.52712],0.73,0.0],["Gold",[0.95597,0.40724,0.14703],0.21,0.56],["Obsidian",[0.00246,0.00274,0.01444],0.12,0.5],["Dusk",[0.0185,0.04092,0.12214],0.31,0.22],["GlowSun",[1.0,0.89627,0.2462],0.3,0.0],["Soot",[0.00605,0.00605,0.02122],0.34,0.14],["Moon",[0.93869,0.86316,0.38133],0.22,0.4],["GlowWhite",[0.87137,0.96469,1.0],0.43,0.0],["Ice",[0.33716,0.50289,0.71569],0.38,0.24],["TintComet",[1.0,0.0648,0.01161],0.39,0.0],["TintShadow",[0.31855,0.02519,0.01033],0.51,0.0],["Dream",[0.07227,0.1912,0.28315],0.26,0.44],["Biolume",[0.16827,0.80695,0.62396],0.23,0.4],["Bubble • marshmallow",[1.0,0.89627,0.69387],0.43,0.0],["Tint • Lagoon 00",[0.32778,0.22697,0.96469],0.29,0.0],["Tint • Lagoon 01",[0.28315,0.24228,0.9911],0.29,0.0],["Tint • Lagoon 02",[0.23455,0.26636,1.0],0.29,0.0],["Tint • Lagoon 03",[0.1912,0.29177,1.0],0.29,0.0],["Tint • Lagoon 04",[0.14996,0.32314,1.0],0.29,0.0],["Tint • Lagoon 05",[0.11697,0.3564,1.0],0.29,0.0],["Tint • Lagoon 06",[0.09084,0.40198,1.0],0.29,0.0],["Tint • Lagoon 07",[0.07421,0.4452,1.0],0.29,0.0],["Tint • Lagoon 08",[0.0648,0.49102,1.0],0.29,0.0],["Tint • Lagoon 09",[0.07619,0.53948,1.0],0.29,0.0],["Tint • Lagoon 10",[0.10702,0.5972,1.0],0.29,0.0],["Tint • Lagoon 11",[0.16827,0.65837,1.0],0.29,0.0],["Bubble • pink sherbet",[1.0,0.50888,0.62396],0.36,0.0],["Bubble • strawberry",[1.0,0.25415,0.45079],0.4,0.0],["Bubble • eyeliner",[0.01444,0.007,0.04667],0.33,0.0],["Bubble • giggle",[0.10702,0.01096,0.07819],0.36,0.0],["Bubble • marigold",[1.0,0.45079,0.04667],0.25,0.54],["Glow • sherbet",[1.0,0.78354,0.21586],0.25,0.09],["Glow • soda",[0.18116,0.93869,1.0],0.2,0.0],["Glow • pearl",[1.0,0.98225,0.87137],0.16,0.0],["Bubble • opaline",[0.0382,0.66539,0.9131],0.21,0.12],["Bubble • moon glass",[0.00802,0.00478,0.0331],0.15,0.0],["Sapphire • lateral mantle",[0.045,0.154,0.405],0.34,0.16],["Pearl • underbelly",[0.741,0.854,1.0],0.33,0.08],["Moonstone • ventral pleats",[0.43,0.615,0.881],0.38,0.06],["Iris • violet reflected light",[0.218,0.184,0.536],0.31,0.19],["Indigo • midnight back",[0.034,0.047,0.184],0.35,0.14],["Abyss • eye and lip",[0.006,0.009,0.036],0.23,0.18],["Champagne • hand chased gold",[0.947,0.489,0.134],0.26,0.66],["Glow • aurora cyan",[0.108,0.834,1.0],0.22,0.06],["Glow • warm starlight",[1.0,0.764,0.356],0.29,0.2],["Glow • white nova",[0.837,0.972,1.0],0.24,0.01],["Lotus",[1.0,0.09531,0.25016],0.24,0.17],["GlowDawn",[1.0,0.23074,0.12477],0.43,0.0],["Pearl",[0.7011,0.73791,0.90466],0.24,0.33],["Jade",[0.00913,0.27468,0.21953],0.22,0.45],["GlowFrost",[0.18782,0.95597,1.0],0.43,0.0],["Sky",[0.16513,0.53328,0.86316],0.18,0.35],["Jet",[0.02843,0.01681,0.11193],0.22,0.37],["Shell",[0.29614,0.22697,0.86316],0.23,0.48],["Orrery / midnight enamel",[0.012,0.014,0.058],0.36,0.08],["Orrery / blue velvet",[0.04,0.045,0.211],0.36,0.08],["Orrery / gilded ivy",[0.98,0.519,0.115],0.24,0.69],["Orrery / periwinkle stone",[0.608,0.562,0.886],0.38,0.08],["Orrery / bluebell glass",[0.182,0.104,0.558],0.31,0.21],["Orrery / honey brass",[0.519,0.189,0.048],0.31,0.58],["Glow / candlelight",[1.0,0.823,0.404],0.31,0.1],["Glow / honey glass",[1.0,0.423,0.094],0.32,0.04],["Glow / polar star",[0.143,0.875,0.995],0.28,0.15],["Orrery / lazurite",[0.032,0.221,0.626],0.27,0.16],["Orrery / lilac crystal",[0.531,0.214,0.762],0.24,0.18],["Chestnut",[0.236,0.068,0.046],0.57,0.0],["Heartwood",[0.395,0.127,0.063],0.58,0.0],["Leaf1",[0.903,0.113,0.028],0.64,0.0],["Leaf2",[0.998,0.313,0.042],0.64,0.0],["Leaf3",[1.0,0.659,0.143],0.64,0.0],["GlowStars",[1.0,0.786,0.268],0.36,0.0],["Leaf0",[0.504,0.034,0.032],0.64,0.0],["Silk",[0.782,0.026,0.044],0.41,0.0],["Gilding",[0.978,0.515,0.111],0.3,0.55],["GlowHoney",[1.0,0.378,0.056],0.5,0.0],["Sorbet",[0.95597,0.05127,0.17465],0.21,0.0],["Mint",[0.01229,0.7913,0.60383],0.23,0.0],["Apricot",[1.0,0.29177,0.10462],0.29,0.0],["Ink",[0.01444,0.00972,0.0331],0.43,0.0]], files={"nova":"mesh_nova-bf468acdd4.json","echo":"mesh_echo-c8b224edf3.json","velvet":"mesh_velvet-f337977d8e.json","ember":"mesh_ember-318b68f6c3.json","pulse":"mesh_pulse-5ad63c1f3d.json","lune":"mesh_lune-daeeff0d92.json","Toy6":"mesh_Toy6-b2cbe912be.json","W":"mesh_W-774978cfc6.json","Seal0":"mesh_Seal0-a59161ca1b.json","Seal1":"mesh_Seal1-8e1fb7c036.json","Seal2":"mesh_Seal2-1dd71d4c9a.json","Seal3":"mesh_Seal3-7a31ad518d.json","Seal4":"mesh_Seal4-24436aa899.json","Seal5":"mesh_Seal5-358f0551d2.json","Palace":"mesh_Palace-f6cb2f7a7d.json","Tree":"mesh_Tree-47930ed163.json","Toy1":"mesh_Toy1-a83d28707f.json","Toy2":"mesh_Toy2-13b9cde958.json","Toy3":"mesh_Toy3-487eb37392.json","Toy4":"mesh_Toy4-8c46e61181.json","Toy5":"mesh_Toy5-22663bb869.json"}
@@ -60,8 +92,7 @@ function request(name,priority='auto'){
 // Start the selected traveller while Three.js and the world scripts download.
 // A single network failure must not trap a player behind the loading screen.
 const actors=['nova','echo','velvet','ember','pulse','lune']
-let style
-try{style=JSON.parse(localStorage.getItem('divine.1'+(localStorage.getItem('divine.pass.1.active')?'.'+localStorage.getItem('divine.pass.1.active'):''))||'{}')?.style}catch{}
+const style=window.DR_ARRIVAL
 const hero=actors[style?.body]||'lune'
 let release
 const first=new Promise(resolve=>{release=resolve})
@@ -82,11 +113,14 @@ addEventListener('DOMContentLoaded',()=>{
 </head>
 <body>
 <div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
-<div style="display:grid;justify-items:center;gap:18px"><img src="assets/look-momo.webp" alt="" style="width:134px;height:134px;border-radius:50%;object-fit:cover;box-shadow:0 0 76px #bd88ff68">
+<div style="display:grid;justify-items:center;gap:18px"><img id="firstPortrait" alt="" style="width:134px;height:134px;border-radius:50%;object-fit:cover;box-shadow:0 0 76px #bd88ff68">
 <strong style="font-size:25px;letter-spacing:.2em">深夜乐团</strong><span style="font-size:11px;letter-spacing:.36em;color:#a1e8ff">MIDNIGHT BAND</span>
 <span id="welcome" style="font-size:14px">正在唤醒六境…</span><small style="font-size:12px;color:#b6b6d9">免费试玩 · 公开大厅使用临时代号</small>
 <button hidden id="retryGame" style="background:#fff;color:#22133e;border-radius:2rem;padding:.7em 1.4em" onclick="location.reload()">重新连接</button></div></div>
-<script>const retryGameTimer=setTimeout(()=>{document.getElementById('welcome').textContent='加载时间较长，请检查网络';document.getElementById('retryGame').hidden=false},22000);
+<script>
+const portraitKey=DR_ARRIVAL.portraits[DR_ARRIVAL.body]
+document.getElementById('firstPortrait').src='assets/'+portraitKey+'.webp'
+const retryGameTimer=setTimeout(()=>{document.getElementById('welcome').textContent='加载时间较长，请检查网络';document.getElementById('retryGame').hidden=false},22000);
 addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(window.TRIAL&&document.getElementById('level').style.getPropertyValue('--earned')){clearTimeout(retryGameTimer);document.getElementById('curtain').remove()}})</script>
 <main id="world" aria-label="神的世界">
   <div id="look" aria-hidden="true">
@@ -186,5 +220,5 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
 <output id="toast" role="status"></output>
 <script defer src="vendor/three.min.js"></script>
 <script defer src="relay-75edc7f9be.js"></script>
-<script defer src="travel-8d69f11d4a.js"></script>
+<script defer src="travel-0f8864eee5.js"></script>
 </body></html>
