@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="神的世界 · 深夜乐团。选择你的旅人，和朋友在六个世界里找回一首歌。免费试玩，无需登录。">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071014">
+<title>神的世界 · 深夜乐团</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e1617'/%3E%3Cpath d='M32 6Q33 30 56 32Q33 34 32 58Q31 34 8 32Q31 30 32 6' fill='%23ffdf94'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="scene-27edf3e05f.css">
+</head>
+<body>
+<div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
+<div style="display:grid;justify-items:center;gap:18px"><img src="assets/look-momo.webp" alt="" style="width:134px;height:134px;border-radius:50%;object-fit:cover;box-shadow:0 0 76px #bd88ff68">
+<strong style="font-size:25px;letter-spacing:.2em">深夜乐团</strong><span style="font-size:11px;letter-spacing:.36em;color:#a1e8ff">MIDNIGHT BAND</span>
+<span id="welcome" style="font-size:14px">正在唤醒六境…</span><small style="font-size:12px;color:#b6b6d9">免费试玩 · 公开大厅使用临时代号</small>
+<button hidden id="retryGame" style="background:#fff;color:#22133e;border-radius:2rem;padding:.7em 1.4em" onclick="location.reload()">重新连接</button></div></div>
+<script>const retryGameTimer=setTimeout(()=>{document.getElementById('welcome').textContent='加载时间较长，请检查网络';document.getElementById('retryGame').hidden=false},22000);
+addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementById('level').style.getPropertyValue('--earned')){clearTimeout(retryGameTimer);document.getElementById('curtain').remove()}})</script>
+<main id="world" aria-label="神的世界">
+  <div id="look" aria-hidden="true">
+    <div id="sky"><img id="land" src="assets/lotus.webp" alt="" draggable="false" fetchpriority="high"></div>
+    <div class="shade"></div>
+    
+  </div>
+  <header>
+    <div class="wordmark" aria-label="神的世界"><span data-art="nova"></span><div>神的世界</div><small>DIVINE REALMS</small></div>
+    <div class="status">
+      <button id="power" data-do="quests" title="完成任务，获得愿力"><span data-art="fire"></span><span class="powername">愿力</span><strong id="amount">60</strong><i data-art="plus"></i></button>
+      <b></b>
+      <button data-do="language" id="lang" data-art="globe" aria-label="切换语言" title="Language"></button>
+      <button data-do="audio" id="audio" data-art="mute" aria-label="开启声音" title="开启声音"></button>
+      <button data-do="fullscreen" id="full" data-art="screen" aria-label="全屏" title="全屏"></button>
+      <button data-do="settings" data-art="gear" aria-label="设置" title="设置"></button>
+    </div>
+  </header>
+  <div class="crew">
+    <button data-do="avatar" id="me"><span id="face"></span><strong class="usertext"></strong><i>换装</i></button>
+    <button id="level" data-do="passport" aria-label="旅人护照" title="旅人护照">LV.1</button>
+    <button id="online" data-do="people">独行</button>
+  </div>
+  <nav id="rail" aria-label="游戏功能">
+    <button data-do="daily" id="daily"><span data-art="sticks"></span>每日运势</button>
+    <button data-do="quests"><span data-art="scroll"></span>修行任务</button>
+    <button data-do="book"><span data-art="book"></span>心愿簿</button>
+    <button data-do="share"><span data-art="hands"></span>同心互助</button>
+    <button data-do="shop"><span data-art="coat"></span>旅人衣橱</button>
+  </nav>
+  <section class="waypoints" aria-label="场景互动">
+    <button class="spot" id="altar" data-do="goto" data-id="0"><span class="gem"></span><em id="aname"></em></button>
+    <button class="spot" id="trial" data-do="goto" data-id="1"><span class="gem"></span><em id="tname"></em></button>
+    <button class="spot" id="lectern" data-do="goto" data-id="3"><span class="gem"></span><em>见闻录</em></button>
+    <button class="spot" id="trail" data-do="peace"><span class="gem"></span><em></em></button>
+    <button class="spot" id="belfry" data-do="goto" data-id="5" hidden><span class="gem"></span><em></em></button>
+    <button class="spot" id="pond" data-do="goto" data-id="6" hidden><span class="gem"></span><em></em></button>
+    <button class="spot" id="gate" data-do="goto" data-id="2"><span class="gem"></span><em>寻光</em></button>
+  </section>
+  <div id="hunt" hidden><button data-do="advance">寻光　<b>0 / 3</b>　前往下一颗 ›</button><button data-do="gate" aria-label="退出寻光">×</button></div>
+  <div id="stillness"><strong id="restclock"></strong><button data-do="rise">起身</button></div>
+  <div id="stick" aria-label="摇杆"><i></i></div>
+  <section id="gestures" aria-label="随身修行">
+    <button data-do="bow"><span data-art="bow"></span>合掌</button>
+    <button data-do="sit"><span data-art="zen"></span>打坐</button>
+    <button data-do="sounds" data-id="wood"><span data-art="wood"></span>木鱼</button>
+    <button data-do="sounds" data-id="beads"><span data-art="beads"></span>念珠</button>
+    <button data-do="sounds" data-id="bowl"><span data-art="bowl"></span>音疗</button>
+  </section>
+  <section class="place">
+    <button data-do="map" class="destination" aria-label="查看全部圣境">
+      <div class="eyebrow"><span data-art="temple" id="crest"></span><span id="tradition"></span><i></i></div>
+      <h1 id="name"></h1>
+    </button>
+    <div id="route"><button data-do="prev" data-art="left" aria-label="上一境"></button>
+      <div id="dots"></div>
+      <button data-do="next" data-art="right" aria-label="下一境"></button>
+      <button data-do="map" class="maplink" aria-label="切换圣境"><span data-art="map"></span>六境地图</button>
+    </div>
+  </section>
+  <div id="movehint"><kbd>WASD</kbd>行走<i></i>拖动环顾<i></i><kbd>E</kbd>互动</div>
+  <button id="compass" data-do="explore"><span data-art="map"></span><b></b></button>
+  <button id="viewpoint" data-do="viewpoint" data-art="eye" aria-pressed="false" title="第一人称漫游" aria-label="第一人称漫游"></button>
+  <button id="return" data-do="home" title="回到入口" aria-label="回到入口" data-art="focus"></button>
+  <button id="pray" data-do="wish" aria-label="祈愿，消耗20愿力"><span class="disc"></span><span class="petals" data-art="nova"></span><strong>祈愿</strong></button>
+</main>
+<section id="sanctum" hidden aria-label="修行"></section>
+<dialog id="modal" aria-labelledby="mtitle">
+  <div class="paper">
+    <button class="close" data-art="close" data-do="close" aria-label="关闭"></button>
+    <div id="body"></div>
+  </div>
+</dialog>
+<div id="flash"></div>
+<output id="toast" role="status"></output>
+<script defer src="vendor/three.min.js"></script>
+<script defer src="forms.js"></script>
+<script defer src="relay-75edc7f9be.js"></script>
+<script defer src="travel-6468f3dd83.js"></script>
+</body></html>
