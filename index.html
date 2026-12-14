@@ -5,12 +5,80 @@
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="神的世界 · 深夜乐团。选择你的旅人，和朋友在六个世界里找回一首歌。免费试玩，无需登录。">
 
-<meta charset="utf-8">
+<meta charset="utf-8"><script>// Inline only in the hosted build. The portable build embeds the original library.
+;(()=>{
+'use strict'
+const materials=[["Nova skin",[0.92158,0.57112,0.42327],0.47,0.0],["Nova hair · slate",[0.21953,0.25818,0.38133],0.35,0.0],["Nova rouge",[0.71569,0.24228,0.21223],0.5,0.0],["Nova eyeliner",[0.00972,0.00478,0.01161],0.48,0.0],["Nova vermouth",[0.31399,0.02624,0.05781],0.38,0.0],["Nova pout",[0.67244,0.13014,0.13563],0.39,0.0],["Nova hair · satin",[0.4452,0.46208,0.62396],0.38,0.0],["Nova hair · frost",[0.8388,0.83077,0.89627],0.34,0.0],["NOIR · titanium",[0.15293,0.17144,0.25016],0.29,0.46],["NOIR · vinyl",[0.00857,0.00802,0.01764],0.29,0.0],["NOIR · nickel",[0.47932,0.52712,0.67244],0.23,0.62],["NOIR · soft",[0.00518,0.00478,0.00913],0.55,0.0],["NOIR · ballistic twill",[0.02217,0.02122,0.04092],0.49,0.0],["Tint · Nova garnet",[0.30947,0.00335,0.02519],0.38,0.0],["Tint · Nova lacquer",[0.86316,0.00518,0.02122],0.25,0.0],["NOIR · graphite",[0.06125,0.05613,0.08438],0.35,0.0],["NOIR · platinum",[0.87962,0.87962,1.0],0.19,0.51],["Glow · recording light",[1.0,0.00402,0.01764],0.26,0.0],["NOIR · china",[1.0,0.95597,0.89627],0.34,0.0],["Nova copper",[0.41789,0.05448,0.02122],0.29,0.0],["Nova gaze",[0.13843,0.01444,0.02519],0.32,0.0],["Echo skin",[0.82279,0.47353,0.30054],0.51,0.0],["Echo hair · abyss",[0.00857,0.01161,0.05951],0.31,0.0],["Echo · patch",[0.81485,0.60383,0.43966],0.48,0.0],["Echo rouge",[0.49693,0.14126,0.11444],0.48,0.0],["Echo smirk",[0.18782,0.03689,0.0382],0.51,0.0],["Echo hair · midnight",[0.01444,0.0319,0.13563],0.32,0.0],["Echo hair · blue satin",[0.0319,0.09759,0.30054],0.32,0.0],["Echo · onyx",[0.00518,0.00518,0.01033],0.31,0.0],["Echo · storm",[0.01521,0.01444,0.03071],0.48,0.0],["Tint · Echo sulphur",[0.55201,0.92158,0.00972],0.4,0.0],["Echo kohl",[0.01033,0.00605,0.016],0.42,0.0],["Echo amber",[0.73791,0.36625,0.0356],0.29,0.0],["Echo gaze",[0.36131,0.10462,0.02217],0.32,0.0],["Tint · Echo acid",[0.29177,0.49102,0.00478],0.43,0.0],["Glow · Echo live",[0.71569,1.0,0.09759],0.24,0.0],["Echo · workwear",[0.02956,0.0356,0.06848],0.43,0.0],["Alabaster",[0.964,0.842,0.711],0.49,0.0],["DustyRose",[0.663,0.309,0.316],0.54,0.0],["TintMist",[0.764,0.583,0.813],0.42,0.0],["Kohl",[0.027,0.009,0.031],0.52,0.0],["Mulberry",[0.204,0.069,0.113],0.53,0.0],["Ivory",[0.997,0.924,0.849],0.41,0.0],["HoneyBrass",[0.954,0.562,0.219],0.34,0.59],["Opal",[0.365,0.68,0.83],0.21,0.24],["GlowOpal",[0.917,0.946,1.0],0.23,0.15],["TintSmokyViolet",[0.223,0.13,0.291],0.37,0.0],["TintVesper",[0.481,0.309,0.548],0.39,0.0],["TintAubergine",[0.113,0.047,0.128],0.39,0.0],["Linen",[1.0,0.872,0.687],0.59,0.0],["Saffron",[0.981,0.211,0.017],0.52,0.0],["Coffee",[0.084,0.024,0.017],0.58,0.0],["Guava",[0.875,0.25,0.175],0.57,0.0],["Rust",[0.664,0.067,0.011],0.56,0.0],["Ink",[0.008,0.004,0.009],0.41,0.0],["Chalk",[1.0,0.966,0.848],0.47,0.0],["Amber",[1.0,0.454,0.036],0.31,0.0],["Butter",[1.0,0.764,0.235],0.35,0.0],["Cedar",[0.338,0.078,0.026],0.54,0.0],["TintTape",[0.133,0.125,0.132],0.46,0.0],["Ginger",[1.0,0.39,0.041],0.51,0.0],["TintWaxedLeather",[0.016,0.019,0.034],0.32,0.0],["OldGold",[0.912,0.435,0.114],0.31,0.52],["SmokedGlass",[0.016,0.138,0.181],0.25,0.3],["Aqua",[0.073,0.342,0.384],0.23,0.4],["Silver",[0.746,0.709,0.696],0.31,0.39],["TintCarbon",[0.052,0.055,0.082],0.35,0.0],["Shearling",[0.947,0.726,0.464],0.76,0.0],["Chino",[0.309,0.18,0.105],0.63,0.0],["Soot",[0.01096,0.00802,0.02624],0.63,0.0],["Freehand",[0.02029,0.00802,0.05286],0.64,0.0],["Bit",[0.16513,0.06301,0.28744],0.26,0.22],["Stud",[0.53328,0.521,0.73046],0.18,0.64],["Radio",[0.67954,0.97345,0.00802],0.28,0.19],["Mouth",[0.00274,0.00246,0.00972],0.34,0.0],["Snow",[1.0,0.90466,0.84687],0.36,0.0],["Tongue",[0.98225,0.04817,0.13014],0.29,0.0],["TintBerry",[0.2705,0.00605,0.05951],0.4,0.14],["GlowRich",[0.70838,0.97345,0.0648],0.25,0.0],["TintCandy",[0.73791,0.00913,0.18782],0.32,0.16],["Felt",[1.0,0.80695,0.52712],0.73,0.0],["Gold",[0.95597,0.40724,0.14703],0.21,0.56],["Obsidian",[0.00246,0.00274,0.01444],0.12,0.5],["Dusk",[0.0185,0.04092,0.12214],0.31,0.22],["GlowSun",[1.0,0.89627,0.2462],0.3,0.0],["Soot",[0.00605,0.00605,0.02122],0.34,0.14],["Moon",[0.93869,0.86316,0.38133],0.22,0.4],["GlowWhite",[0.87137,0.96469,1.0],0.43,0.0],["Ice",[0.33716,0.50289,0.71569],0.38,0.24],["TintComet",[1.0,0.0648,0.01161],0.39,0.0],["TintShadow",[0.31855,0.02519,0.01033],0.51,0.0],["Dream",[0.07227,0.1912,0.28315],0.26,0.44],["Biolume",[0.16827,0.80695,0.62396],0.23,0.4],["Bubble • marshmallow",[1.0,0.89627,0.69387],0.43,0.0],["Tint • Lagoon 00",[0.32778,0.22697,0.96469],0.29,0.0],["Tint • Lagoon 01",[0.28315,0.24228,0.9911],0.29,0.0],["Tint • Lagoon 02",[0.23455,0.26636,1.0],0.29,0.0],["Tint • Lagoon 03",[0.1912,0.29177,1.0],0.29,0.0],["Tint • Lagoon 04",[0.14996,0.32314,1.0],0.29,0.0],["Tint • Lagoon 05",[0.11697,0.3564,1.0],0.29,0.0],["Tint • Lagoon 06",[0.09084,0.40198,1.0],0.29,0.0],["Tint • Lagoon 07",[0.07421,0.4452,1.0],0.29,0.0],["Tint • Lagoon 08",[0.0648,0.49102,1.0],0.29,0.0],["Tint • Lagoon 09",[0.07619,0.53948,1.0],0.29,0.0],["Tint • Lagoon 10",[0.10702,0.5972,1.0],0.29,0.0],["Tint • Lagoon 11",[0.16827,0.65837,1.0],0.29,0.0],["Bubble • pink sherbet",[1.0,0.50888,0.62396],0.36,0.0],["Bubble • strawberry",[1.0,0.25415,0.45079],0.4,0.0],["Bubble • eyeliner",[0.01444,0.007,0.04667],0.33,0.0],["Bubble • giggle",[0.10702,0.01096,0.07819],0.36,0.0],["Bubble • marigold",[1.0,0.45079,0.04667],0.25,0.54],["Glow • sherbet",[1.0,0.78354,0.21586],0.25,0.09],["Glow • soda",[0.18116,0.93869,1.0],0.2,0.0],["Glow • pearl",[1.0,0.98225,0.87137],0.16,0.0],["Bubble • opaline",[0.0382,0.66539,0.9131],0.21,0.12],["Bubble • moon glass",[0.00802,0.00478,0.0331],0.15,0.0],["Sapphire • lateral mantle",[0.045,0.154,0.405],0.34,0.16],["Pearl • underbelly",[0.741,0.854,1.0],0.33,0.08],["Moonstone • ventral pleats",[0.43,0.615,0.881],0.38,0.06],["Iris • violet reflected light",[0.218,0.184,0.536],0.31,0.19],["Indigo • midnight back",[0.034,0.047,0.184],0.35,0.14],["Abyss • eye and lip",[0.006,0.009,0.036],0.23,0.18],["Champagne • hand chased gold",[0.947,0.489,0.134],0.26,0.66],["Glow • aurora cyan",[0.108,0.834,1.0],0.22,0.06],["Glow • warm starlight",[1.0,0.764,0.356],0.29,0.2],["Glow • white nova",[0.837,0.972,1.0],0.24,0.01],["Lotus",[1.0,0.09531,0.25016],0.24,0.17],["GlowDawn",[1.0,0.23074,0.12477],0.43,0.0],["Pearl",[0.7011,0.73791,0.90466],0.24,0.33],["Jade",[0.00913,0.27468,0.21953],0.22,0.45],["GlowFrost",[0.18782,0.95597,1.0],0.43,0.0],["Sky",[0.16513,0.53328,0.86316],0.18,0.35],["Jet",[0.02843,0.01681,0.11193],0.22,0.37],["Shell",[0.29614,0.22697,0.86316],0.23,0.48],["Orrery / midnight enamel",[0.012,0.014,0.058],0.36,0.08],["Orrery / blue velvet",[0.04,0.045,0.211],0.36,0.08],["Orrery / gilded ivy",[0.98,0.519,0.115],0.24,0.69],["Orrery / periwinkle stone",[0.608,0.562,0.886],0.38,0.08],["Orrery / bluebell glass",[0.182,0.104,0.558],0.31,0.21],["Orrery / honey brass",[0.519,0.189,0.048],0.31,0.58],["Glow / candlelight",[1.0,0.823,0.404],0.31,0.1],["Glow / honey glass",[1.0,0.423,0.094],0.32,0.04],["Glow / polar star",[0.143,0.875,0.995],0.28,0.15],["Orrery / lazurite",[0.032,0.221,0.626],0.27,0.16],["Orrery / lilac crystal",[0.531,0.214,0.762],0.24,0.18],["Chestnut",[0.236,0.068,0.046],0.57,0.0],["Heartwood",[0.395,0.127,0.063],0.58,0.0],["Leaf1",[0.903,0.113,0.028],0.64,0.0],["Leaf2",[0.998,0.313,0.042],0.64,0.0],["Leaf3",[1.0,0.659,0.143],0.64,0.0],["GlowStars",[1.0,0.786,0.268],0.36,0.0],["Leaf0",[0.504,0.034,0.032],0.64,0.0],["Silk",[0.782,0.026,0.044],0.41,0.0],["Gilding",[0.978,0.515,0.111],0.3,0.55],["GlowHoney",[1.0,0.378,0.056],0.5,0.0],["Sorbet",[0.95597,0.05127,0.17465],0.21,0.0],["Mint",[0.01229,0.7913,0.60383],0.23,0.0],["Apricot",[1.0,0.29177,0.10462],0.29,0.0],["Ink",[0.01444,0.00972,0.0331],0.43,0.0]], files={"nova":"mesh_nova-bf468acdd4.json","echo":"mesh_echo-c8b224edf3.json","velvet":"mesh_velvet-f337977d8e.json","ember":"mesh_ember-318b68f6c3.json","pulse":"mesh_pulse-5ad63c1f3d.json","lune":"mesh_lune-daeeff0d92.json","Toy6":"mesh_Toy6-b2cbe912be.json","W":"mesh_W-774978cfc6.json","Seal0":"mesh_Seal0-a59161ca1b.json","Seal1":"mesh_Seal1-8e1fb7c036.json","Seal2":"mesh_Seal2-1dd71d4c9a.json","Seal3":"mesh_Seal3-7a31ad518d.json","Seal4":"mesh_Seal4-24436aa899.json","Seal5":"mesh_Seal5-358f0551d2.json","Palace":"mesh_Palace-f6cb2f7a7d.json","Tree":"mesh_Tree-47930ed163.json","Toy1":"mesh_Toy1-a83d28707f.json","Toy2":"mesh_Toy2-13b9cde958.json","Toy3":"mesh_Toy3-487eb37392.json","Toy4":"mesh_Toy4-8c46e61181.json","Toy5":"mesh_Toy5-22663bb869.json"}
+const parts=Object.create(null), shade=Object.create(null)
+window.DR_FORMS=[materials,parts,shade]
+const pending=new Map(), complete=new Set()
+
+function decode(raw,width,start,end,out){
+  let cursor=start
+  for(let column=0;column<width;column++){
+    let value=0
+    for(let i=start+column;i<end;i+=width){
+      value=(value+raw.charCodeAt(cursor++))&255
+      out[i]=value
+    }
+  }
+}
+function unpack(name,rows){
+  const decoded=Object.create(null)
+  for(const [key,[count,data,ao]] of Object.entries(rows)){
+    const raw=atob(data), vertices=count*10
+    if(!Number.isInteger(count)||count<1||count>65535||raw.length<=vertices||(raw.length-vertices)%6!==0)throw Error('Invalid mesh')
+    const bytes=new Uint8Array(raw.length)
+    decode(raw,10,0,vertices,bytes)
+    decode(raw,2,vertices,raw.length,bytes)
+    decoded[key]=[count,bytes]
+    if(ao)shade[key]=ao
+  }
+  if(!Object.keys(decoded).length)throw Error('Empty mesh')
+  Object.assign(parts,decoded)
+  complete.add(name)
+}
+
+function request(name,priority='auto'){
+  if(complete.has(name))return Promise.resolve(true)
+  if(pending.has(name))return pending.get(name)
+  if(!files[name])return Promise.resolve(false)
+  const controller=new AbortController()
+  const timeout=setTimeout(()=>controller.abort(),12000)
+  const task=fetch(files[name],{signal:controller.signal,priority})
+    .then(response=>{
+       if(!response.ok)throw Error('Mesh download failed')
+       return response.json()
+    })
+    .then(data=>{unpack(name,data);return true})
+    .catch(()=>false)
+    .finally(()=>{clearTimeout(timeout);pending.delete(name)})
+  pending.set(name,task)
+  return task
+}
+
+// Start the selected traveller while Three.js and the world scripts download.
+// A single network failure must not trap a player behind the loading screen.
+const actors=['nova','echo','velvet','ember','pulse','lune']
+let style
+try{style=JSON.parse(localStorage.getItem('divine.1')||'{}')?.style}catch{}
+const hero=actors[style?.body]||'lune'
+let release
+const first=new Promise(resolve=>{release=resolve})
+const lazy=window.DR_LAZY={actors,request,loaded:k=>complete.has(k),first,release,actorReady:false}
+request(hero,'high')
+if(Number.isInteger(style?.toy)&&style.toy>0)request('Toy'+style.toy)
+addEventListener('DOMContentLoaded',()=>{
+  if(!document.getElementById('stage'))release()
+  if(!lazy.actorReady)setTimeout(release,5000)
+})
+})()
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#071014">
 <title>神的世界 · 深夜乐团</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e1617'/%3E%3Cpath d='M32 6Q33 30 56 32Q33 34 32 58Q31 34 8 32Q31 30 32 6' fill='%23ffdf94'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="scene-27edf3e05f.css">
+<link rel="stylesheet" href="scene-7ac3de8b96.css">
 </head>
 <body>
 <div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
@@ -19,11 +87,21 @@
 <span id="welcome" style="font-size:14px">正在唤醒六境…</span><small style="font-size:12px;color:#b6b6d9">免费试玩 · 公开大厅使用临时代号</small>
 <button hidden id="retryGame" style="background:#fff;color:#22133e;border-radius:2rem;padding:.7em 1.4em" onclick="location.reload()">重新连接</button></div></div>
 <script>const retryGameTimer=setTimeout(()=>{document.getElementById('welcome').textContent='加载时间较长，请检查网络';document.getElementById('retryGame').hidden=false},22000);
-addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementById('level').style.getPropertyValue('--earned')){clearTimeout(retryGameTimer);document.getElementById('curtain').remove()}})</script>
+addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(window.TRIAL&&document.getElementById('level').style.getPropertyValue('--earned')){clearTimeout(retryGameTimer);document.getElementById('curtain').remove()}})</script>
 <main id="world" aria-label="神的世界">
   <div id="look" aria-hidden="true">
-    <div id="sky"><img id="land" src="assets/lotus.webp" alt="" draggable="false" fetchpriority="high"></div>
-    <div class="shade"></div>
+    <div id="sky"><img id="land" alt="" draggable="false" fetchpriority="high"></div>
+    <script>(()=>{
+  const skies=['lotus','dao','tarot','choir','greek','egypt']
+  let at=2
+  try{
+    const saved=JSON.parse(localStorage.getItem('divine.1')||'{}')?.at
+    if(Number.isInteger(saved)&&skies[saved])at=saved
+  }catch{}
+  const land=document.getElementById('land')
+  land.fetchPriority='low'
+  land.src='assets/'+skies[at]+'.webp'
+})()</script><div class="shade"></div>
     
   </div>
   <header>
@@ -43,11 +121,11 @@ addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementByI
     <button id="online" data-do="people">独行</button>
   </div>
   <nav id="rail" aria-label="游戏功能">
-    <button data-do="daily" id="daily"><span data-art="sticks"></span>每日运势</button>
-    <button data-do="quests"><span data-art="scroll"></span>修行任务</button>
-    <button data-do="book"><span data-art="book"></span>心愿簿</button>
-    <button data-do="share"><span data-art="hands"></span>同心互助</button>
-    <button data-do="shop"><span data-art="coat"></span>旅人衣橱</button>
+    <button data-do="daily" id="daily" aria-label="每日运势"><span data-art="sticks"></span><b>每日运势</b><em>日签</em></button>
+    <button data-do="quests" aria-label="修行任务"><span data-art="scroll"></span><b>修行任务</b><em>任务</em></button>
+    <button data-do="book" aria-label="心愿簿"><span data-art="book"></span><b>心愿簿</b><em>心愿</em></button>
+    <button data-do="share" aria-label="同心互助"><span data-art="hands"></span><b>同心互助</b><em>互助</em></button>
+    <button data-do="shop" aria-label="旅人衣橱"><span data-art="coat"></span><b>旅人衣橱</b><em>衣橱</em></button>
   </nav>
   <section class="waypoints" aria-label="场景互动">
     <button class="spot" id="altar" data-do="goto" data-id="0"><span class="gem"></span><em id="aname"></em></button>
@@ -60,13 +138,15 @@ addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementByI
   </section>
   <div id="hunt" hidden><button data-do="advance">寻光　<b>0 / 3</b>　前往下一颗 ›</button><button data-do="gate" aria-label="退出寻光">×</button></div>
   <div id="stillness"><strong id="restclock"></strong><button data-do="rise">起身</button></div>
-  <div id="stick" aria-label="摇杆"><i></i></div>
+  <div id="stick" aria-label="摇杆"><i></i><svg aria-hidden="true" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="45" fill="none" stroke="#e0f3ff" stroke-width=".6" stroke-dasharray="1 6.069"/>
+    <path id="windpoint" fill="#fff6db" d="M50 1l5 7-5-1.7L45 8Z"/><use href="#windpoint" transform="rotate(90 50 50)"/><use href="#windpoint" transform="rotate(180 50 50)"/><use href="#windpoint" transform="rotate(270 50 50)"/></svg></div>
   <section id="gestures" aria-label="随身修行">
-    <button data-do="bow"><span data-art="bow"></span>合掌</button>
-    <button data-do="sit"><span data-art="zen"></span>打坐</button>
-    <button data-do="sounds" data-id="wood"><span data-art="wood"></span>木鱼</button>
-    <button data-do="sounds" data-id="beads"><span data-art="beads"></span>念珠</button>
-    <button data-do="sounds" data-id="bowl"><span data-art="bowl"></span>音疗</button>
+    <button data-do="bow" aria-keyshortcuts="1" aria-label="合掌"><span data-art="bow"></span><b>合掌</b><kbd aria-hidden="true">1</kbd></button>
+    <button data-do="sit" aria-keyshortcuts="2" aria-label="打坐"><span data-art="zen"></span><b>打坐</b><kbd aria-hidden="true">2</kbd></button>
+    <button data-do="sounds" data-id="wood" aria-keyshortcuts="3" aria-label="木鱼"><span data-art="wood"></span><b>木鱼</b><kbd aria-hidden="true">3</kbd></button>
+    <button data-do="sounds" data-id="beads" aria-keyshortcuts="4" aria-label="念珠"><span data-art="beads"></span><b>念珠</b><kbd aria-hidden="true">4</kbd></button>
+    <button data-do="sounds" data-id="bowl" aria-keyshortcuts="5" aria-label="音疗"><span data-art="bowl"></span><b>音疗</b><kbd aria-hidden="true">5</kbd></button>
   </section>
   <section class="place">
     <button data-do="map" class="destination" aria-label="查看全部圣境">
@@ -80,10 +160,20 @@ addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementByI
     </div>
   </section>
   <div id="movehint"><kbd>WASD</kbd>行走<i></i>拖动环顾<i></i><kbd>E</kbd>互动</div>
+  <div id="bearing" aria-hidden="true" translate="no"><div></div></div>
   <button id="compass" data-do="explore"><span data-art="map"></span><b></b></button>
   <button id="viewpoint" data-do="viewpoint" data-art="eye" aria-pressed="false" title="第一人称漫游" aria-label="第一人称漫游"></button>
   <button id="return" data-do="home" title="回到入口" aria-label="回到入口" data-art="focus"></button>
-  <button id="pray" data-do="wish" aria-label="祈愿，消耗20愿力"><span class="disc"></span><span class="petals" data-art="nova"></span><strong>祈愿</strong></button>
+  <button id="pray" data-do="wish" aria-label="祈愿，消耗20愿力"><span class="disc"></span><span class="petals" aria-hidden="true"><svg viewBox="0 0 64 54" fill="none">
+  <defs>
+    <linearGradient id="wish-g" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#fff6cd"/><stop offset="1" stop-color="#ffb856"/></linearGradient>
+    <linearGradient id="wish-a" x2=".69" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#7df6ff"/></linearGradient>
+  </defs>
+  <g fill="url(#wish-g)"><path d="M32 1C35 17 37 20 53 24 37 27 35 31 32 48 29 31 27 27 11 24 27 20 29 17 32 1Z"/>
+    <path d="M49 3L51 9 57 11 51 13 49 19 47 13 41 11 47 9Z"/>
+    <path d="M13 6L14.5 10 19 11.5 14.5 13 13 17 11.5 13 7 11.5 11.5 10Z"/></g>
+  <path d="M32 12L36 24 32 36 28 24Z" fill="#fff"/>
+  <path fill="url(#wish-a)" d="M12 26Q11 43 31 51 11 49 5 34L12 37Q10 33 12 26ZM52 26Q53 43 33 51 53 49 59 34L52 37Q54 33 52 26Z"/></svg></span><strong>祈愿</strong><kbd aria-hidden="true">P</kbd></button>
 </main>
 <section id="sanctum" hidden aria-label="修行"></section>
 <dialog id="modal" aria-labelledby="mtitle">
@@ -95,7 +185,6 @@ addEventListener('DOMContentLoaded',()=>{if(window.TRIAL&&document.getElementByI
 <div id="flash"></div>
 <output id="toast" role="status"></output>
 <script defer src="vendor/three.min.js"></script>
-<script defer src="forms.js"></script>
 <script defer src="relay-75edc7f9be.js"></script>
-<script defer src="travel-aeb5cffe24.js"></script>
+<script defer src="travel-15b5ae765e.js"></script>
 </body></html>
