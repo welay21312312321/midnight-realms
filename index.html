@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta name="mr-edition" content="65440c95274d0026">
+<head><meta name="mr-edition" content="a007465e60562ec0">
 <meta charset="utf-8"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://welay21312312321.github.io/midnight-realms/">
@@ -109,7 +109,7 @@ addEventListener('DOMContentLoaded',()=>{
 <meta name="theme-color" content="#071014">
 <title>神的世界 · 深夜乐团</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e1617'/%3E%3Cpath d='M32 6Q33 30 56 32Q33 34 32 58Q31 34 8 32Q31 30 32 6' fill='%23ffdf94'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="scene-3bd8646f55.css">
+<link rel="stylesheet" href="scene-f82e09d398.css">
 </head>
 <body>
 <div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
@@ -206,6 +206,8 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
    <small>实时跟随本机时间，随境每小时变换天气。</small>
   </section>
   <button id="salute" hidden><span data-art="nova"></span><span class="usertext"></span><span>向你挥手</span><b>回应</b></button>
+  <button id="venture" data-do="wild" data-id="book" aria-label="探境"><span data-art="nova"></span><b>探境</b><i></i></button>
+  <section id="journeyHud" hidden aria-label="世界探索"></section>
   <button id="camera" data-do="camera" data-art="camera" aria-keyshortcuts="C" title="旅拍" aria-label="旅拍"></button>
   <section id="photo" aria-label="旅拍" hidden>
    <div class="shotTop"><button data-shot="leave" data-art="close" aria-label="退出旅拍"></button><div class="shotMode"><button data-shot="portrait" aria-pressed="true">人像</button><button data-shot="scenery" aria-pressed="false">风景</button><span id="shotScene"></span></div><button data-shot="reset" data-art="focus" aria-label="重置构图"></button></div>
@@ -242,5 +244,5 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
 <output id="toast" role="status"></output>
 <script defer src="vendor/three.min.js"></script>
 <script defer src="relay-75edc7f9be.js"></script>
-<script defer src="travel-402f64add3.js"></script>
+<script defer src="travel-1fcd2d8b6f.js"></script>
 </body></html>
