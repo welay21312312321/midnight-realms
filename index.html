@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta name="mr-edition" content="20626bb768b6b384">
+<head><meta name="mr-edition" content="876dd4c54cd999c6">
 <meta charset="utf-8"><meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://welay21312312321.github.io/midnight-realms/">
@@ -109,7 +109,7 @@ addEventListener('DOMContentLoaded',()=>{
 <meta name="theme-color" content="#071014">
 <title>神的世界 · 深夜乐团</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e1617'/%3E%3Cpath d='M32 6Q33 30 56 32Q33 34 32 58Q31 34 8 32Q31 30 32 6' fill='%23ffdf94'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="scene-77c4d743ba.css">
+<link rel="stylesheet" href="scene-cc95febb6a.css">
 </head>
 <body>
 <div id="curtain" style="position:fixed;inset:0;display:grid;place-items:center;z-index:500;background:radial-gradient(ellipse at 55% 32%,#402c73,#0b0b29 72%);color:#fff;font-family:system-ui;text-align:center">
@@ -198,6 +198,20 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
   <button id="compass" data-do="explore"><span data-art="map"></span><b></b></button>
   <button id="viewpoint" data-do="viewpoint" data-art="eye" aria-pressed="false" title="第一人称漫游" aria-label="第一人称漫游"></button>
   <button id="return" data-do="home" title="回到入口" aria-label="回到入口" data-art="focus"></button>
+  <button id="camera" data-do="camera" data-art="camera" aria-keyshortcuts="C" title="旅拍" aria-label="旅拍"></button>
+  <section id="photo" aria-label="旅拍" hidden>
+   <div class="shotTop"><button data-shot="leave" data-art="close" aria-label="退出旅拍"></button><div class="shotMode"><button data-shot="portrait" aria-pressed="true">人像</button><button data-shot="scenery" aria-pressed="false">风景</button><span id="shotScene"></span></div><button data-shot="reset" data-art="focus" aria-label="重置构图"></button></div>
+   <div class="shotBody"><p class="shotHint"></p><div class="shotControls">
+    <button data-shot="pose">换姿势</button>
+    <button data-shot="snap" aria-label="拍照"><i></i></button>
+    <button data-shot="lens" aria-label="变焦"><span translate="no">1×</span></button>
+   </div></div>
+   <div class="shotPrint" hidden>
+    <img alt="旅拍照片" id="printImage">
+    <p>长按图片保存，照片仅在本机生成</p>
+    <div><button data-shot="again">重拍</button><a id="shotFile" download>保存照片</a><button data-shot="leave">完成</button></div>
+   </div>
+  </section>
   <button id="pray" data-do="wish" aria-label="祈愿，消耗20愿力"><span class="disc"></span><span class="petals" aria-hidden="true"><svg viewBox="0 0 64 54" fill="none">
   <defs>
     <linearGradient id="wish-g" x2=".32" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#fff6cd"/><stop offset="1" stop-color="#ffb856"/></linearGradient>
@@ -220,5 +234,5 @@ addEventListener('DOMContentLoaded',async()=>{await window.DR_LAZY?.first;if(win
 <output id="toast" role="status"></output>
 <script defer src="vendor/three.min.js"></script>
 <script defer src="relay-75edc7f9be.js"></script>
-<script defer src="travel-0fe9f7a21e.js"></script>
+<script defer src="travel-1f832f3de6.js"></script>
 </body></html>
